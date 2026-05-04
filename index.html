@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Crayfish Platformer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div>
+        <h1>Crayfish Platformer</h1>
+        <p>Reach the glowing pearl. Avoid the red spikes. Collect bubbles for style.</p>
+      </div>
+      <button id="restart" type="button">Restart</button>
+    </header>
+    <canvas id="game" width="960" height="540" aria-label="Platformer game canvas"></canvas>
+    <section class="hud">
+      <span><strong>Move:</strong> A/D or ←/→</span>
+      <span><strong>Jump:</strong> W, ↑, Space</span>
+      <span><strong>Restart:</strong> R</span>
+    </section>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
